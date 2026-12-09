@@ -2,130 +2,46 @@
 
 
 
-* {
-    box-sizing: border-box;
+
+[hidden] {
+    display: none !important;
 }
 
-body {
-    background-color: #f7f3fc;
-    font-family: Arial, sans-serif;
-    margin: 0;
-    color: #444;
-}
-
-nav {
-    background-color: #8e7cc3;
-    color: white;
-    padding: 18px;
+#lockScreen {
+    min-height: 100vh;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
-    flex-wrap: wrap;
+    padding: 20px;
 }
 
-nav h2 {
-    margin: 5px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-}
-
-section {
+.lock-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 18px;
     text-align: center;
-    padding: 25px;
-}
-
-#home h1 {
-    color: #7056a5;
-    font-size: 32px;
-}
-
-.journal-card {
-    background-color: white;
-    max-width: 600px;
-    margin: 25px auto;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 3px 12px #dddddd;
-}
-
-textarea {
     width: 100%;
-    height: 160px;
-    padding: 15px;
-    border: 1px solid #cccccc;
-    border-radius: 10px;
-    font-family: Arial;
-    font-size: 15px;
-    resize: vertical;
+    max-width: 380px;
+    box-shadow: 0 4px 15px #dddddd;
 }
 
-select {
-    padding: 12px;
-    border: 1px solid #cccccc;
-    border-radius: 8px;
-    margin: 10px;
-}
-
-button {
+.lock-card input,
+#changePinPanel input {
     display: block;
-    margin: 20px auto;
-    background-color: #8e7cc3;
-    color: white;
-    padding: 12px 25px;
-    border: none;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    margin: 12px 0;
+    border: 1px solid #cccccc;
     border-radius: 8px;
-    cursor: pointer;
     font-size: 16px;
 }
 
-button:hover {
-    background-color: #7056a5;
-}
-
-.entry {
-    background-color: #f7f3fc;
-    padding: 15px;
-    margin: 15px 0;
-    border-radius: 10px;
-    text-align: left;
-    overflow-wrap: anywhere;
-}
-
-.entry p {
-    white-space: pre-wrap;
-}
-
-footer {
-    text-align: center;
-    padding: 20px;
+.lock-card h1 {
     color: #8e7cc3;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
-@media (max-width: 600px) {
-
-    nav {
-        flex-direction: column;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 6px;
-    }
-
-    #home h1 {
-        font-size: 25px;
-    }
-
-    .journal-card {
-        margin: 15px;
-        padding: 20px;
-    }
+#lockMessage,
+#pinMessage {
+    color: #8e7cc3;
 }
