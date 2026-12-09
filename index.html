@@ -7,27 +7,46 @@
     <title>My Website</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
+    
 <body>
 
-    <h1>Welcome to My Website!</h1>
+    <nav>
+        <h2>My Day Journal ✨</h2>
+        <a href="#home">Home</a>
+        <a href="#journal">My Journal</a>
+        <a href="#mood">My Mood</a>
+    </nav>
 
-    <p>This is my first website.</p>
+    <section id="home">
 
-    <h2>About Me</h2>
+        <h1>Hello, welcome back!</h1>
 
-    <p>I am a student learning web development.</p>
+        <p>Your little space to remember every day.</p>
 
-    <h2>My Interests</h2>
+        <h2 id="today"></h2>
 
-    <ul>
-        <li>Technology</li>
-        <li>Learning Coding</li>
-        <li>Building Projects</li>
-    </ul>
+        <div class="journal-card">
+            <h2>How was your day?</h2>
 
-    <button onclick="showMessage()">Explore More</button>
-    <p id="message"></p>
+            <p>Take a moment to write about today.</p>
+
+            <button onclick="startJournal()">
+                Write Today's Entry
+            </button>
+        </div>
+
+        <div class="journal-card" id="mood">
+            <h2>How are you feeling?</h2>
+            <p>We'll add your mood tracker here.</p>
+        </div>
+
+        <div class="journal-card" id="journal">
+            <h2>Recent Entries</h2>
+            <p>Your journal entries will appear here.</p>
+        </div>
+
+    </section>
+
     <script src="script.js"></script>
 
 </body>
