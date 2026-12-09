@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Day Journal</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <nav>
+        <h2>My Day Journal ✨</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#journal">Write</a>
+            <a href="#entries">Memories</a>
+        </div>
+    </nav>
+
+    <section id="home">
+
+        <h1>Hello, welcome back! 💜</h1>
+
+        <p>Your little space to remember every day.</p>
+
+        <h3 id="today"></h3>
+
+    </section>
+
+    <section id="journal" class="journal-card">
+
+        <h2>How was your day?</h2>
+
+        <p>Take a moment to write about today.</p>
+
+        <textarea id="journalText"
+            placeholder="Dear Diary, today..."></textarea>
+
+        <h3>How are you feeling?</h3>
+
+        <select id="mood">
+            <option value="Happy 😊">Happy 😊</option>
+            <option value="Excited 🤩">Excited 🤩</option>
+            <option value="Calm 😌">Calm 😌</option>
+            <option value="Sad 😔">Sad 😔</option>
+            <option value="Tired 😴">Tired 😴</option>
+        </select>
+
+        <button onclick="saveEntry()">
+            Save My Entry
+        </button>
+
+    </section>
+
+    <section id="entries" class="journal-card">
+
+        <h2>My Recent Memories 📖</h2>
+
+        <div id="entryList">
+            <p>No entries yet. Start writing today!</p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Made with 💜 for your everyday memories.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
