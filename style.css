@@ -3,6 +3,93 @@
 
 
 
+
+/* GENERAL PAGE */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f3eaff, #fff4f8);
+    color: #44345c;
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+    color: #8064ad;
+}
+
+/* JOURNAL CONTENT */
+#appContent {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(100, 70, 140, 0.12);
+}
+
+/* DATE */
+#today {
+    color: #9b83c7;
+    font-weight: bold;
+}
+
+/* TEXT AREA */
+textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 15px;
+    border: 2px solid #e1d5f2;
+    border-radius: 12px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    resize: vertical;
+    outline: none;
+}
+
+textarea:focus {
+    border-color: #a88bd5;
+}
+
+/* SELECT BOX */
+select {
+    padding: 10px;
+    border: 2px solid #e1d5f2;
+    border-radius: 8px;
+    background: white;
+    color: #594574;
+    font-size: 15px;
+}
+
+/* BUTTONS */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #a88bd5;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #8969bd;
+}
+
+/* RECENT MEMORIES */
+#entryList > div {
+    background: #f8f3ff;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 12px;
+    border-left: 4px solid #b49bdc;
+}
+
+/* PRIVACY LOCK */
 [hidden] {
     display: none !important;
 }
@@ -29,7 +116,6 @@
 #changePinPanel input {
     display: block;
     width: 100%;
-    box-sizing: border-box;
     padding: 13px;
     margin: 12px 0;
     border: 1px solid #cccccc;
@@ -37,11 +123,20 @@
     font-size: 16px;
 }
 
-.lock-card h1 {
-    color: #8e7cc3;
-}
-
+.lock-card h1,
 #lockMessage,
 #pinMessage {
     color: #8e7cc3;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    #appContent {
+        padding: 20px;
+        margin: 15px auto;
+    }
 }
