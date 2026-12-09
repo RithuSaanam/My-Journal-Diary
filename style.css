@@ -1,35 +1,79 @@
 
 
+
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background-color: #f0f4ff;
+    background-color: #f7f3fc;
     font-family: Arial, sans-serif;
-    text-align: center;
     margin: 0;
+    color: #444;
+}
+
+nav {
+    background-color: #8e7cc3;
+    color: white;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    margin: 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+section {
+    text-align: center;
+    padding: 25px;
+}
+
+#home h1 {
+    color: #7056a5;
+    font-size: 32px;
+}
+
+.journal-card {
+    background-color: white;
+    max-width: 600px;
+    margin: 25px auto;
     padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #dddddd;
 }
 
-h1 {
-    color: #243b80;
-    font-size: 36px;
+textarea {
+    width: 100%;
+    height: 160px;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    font-family: Arial;
+    font-size: 15px;
+    resize: vertical;
 }
 
-h2 {
-    color: #4056a1;
-}
-
-p {
-    font-size: 18px;
-    color: #444444;
-}
-
-ul {
-    display: inline-block;
-    text-align: left;
-    line-height: 2;
+select {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    margin: 10px;
 }
 
 button {
-    background-color: #4056a1;
+    display: block;
+    margin: 20px auto;
+    background-color: #8e7cc3;
     color: white;
     padding: 12px 25px;
     border: none;
@@ -39,38 +83,49 @@ button {
 }
 
 button:hover {
-    background-color: #243b80;
+    background-color: #7056a5;
 }
 
-nav {
-    background-color: #8e7cc3;
-    padding: 15px;
-    color: white;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-}
-
-.journal-card {
-    background-color: white;
-    padding: 25px;
-    margin: 20px auto;
-    max-width: 500px;
-    border-radius: 15px;
-    box-shadow: 0 3px 10px #dddddd;
-}
-
-body {
+.entry {
     background-color: #f7f3fc;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    text-align: left;
+    overflow-wrap: anywhere;
 }
 
-button {
-    background-color: #8e7cc3;
-    color: white;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 8px;
+.entry p {
+    white-space: pre-wrap;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #8e7cc3;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    #home h1 {
+        font-size: 25px;
+    }
+
+    .journal-card {
+        margin: 15px;
+        padding: 20px;
+    }
 }
