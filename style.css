@@ -1,9 +1,4 @@
 
-
-
-
-
-
 /* GENERAL PAGE */
 * {
     box-sizing: border-box;
@@ -11,39 +6,86 @@
 
 body {
     margin: 0;
-    padding: 20px;
+    padding: 0;
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #f3eaff, #fff4f8);
+    background: #f5efff;
     color: #44345c;
 }
 
-/* HEADINGS */
-h1, h2, h3 {
+/* NAVIGATION BAR */
+nav {
+    background: #9675c7;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 3px 10px rgba(80, 50, 120, 0.15);
+}
+
+nav h2 {
+    color: white;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav button {
+    background: white;
     color: #8064ad;
 }
 
-/* JOURNAL CONTENT */
-#appContent {
-    max-width: 750px;
-    margin: 30px auto;
-    padding: 30px;
-    background: #ffffff;
-    border-radius: 20px;
-    box-shadow: 0 5px 20px rgba(100, 70, 140, 0.12);
+/* HOME SECTION */
+#home {
+    text-align: center;
+    padding: 45px 20px 30px;
 }
 
-/* DATE */
+#home h1 {
+    color: #8064ad;
+    font-size: 30px;
+}
+
+#home p {
+    color: #78678d;
+}
+
 #today {
-    color: #9b83c7;
+    color: #9675c7;
     font-weight: bold;
+}
+
+/* JOURNAL CARDS */
+.journal-card {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(100, 70, 140, 0.10);
+}
+
+h1, h2, h3 {
+    color: #8064ad;
 }
 
 /* TEXT AREA */
 textarea {
     width: 100%;
-    min-height: 130px;
+    min-height: 150px;
     padding: 15px;
-    border: 2px solid #e1d5f2;
+    border: 2px solid #e5d9f5;
     border-radius: 12px;
     font-size: 16px;
     font-family: Arial, sans-serif;
@@ -55,38 +97,45 @@ textarea:focus {
     border-color: #a88bd5;
 }
 
-/* SELECT BOX */
+/* MOOD SELECT */
 select {
-    padding: 10px;
-    border: 2px solid #e1d5f2;
-    border-radius: 8px;
+    padding: 12px;
+    border: 2px solid #e5d9f5;
+    border-radius: 9px;
     background: white;
     color: #594574;
     font-size: 15px;
+    margin-bottom: 15px;
 }
 
 /* BUTTONS */
 button {
-    padding: 12px 20px;
+    padding: 12px 22px;
     border: none;
-    border-radius: 10px;
-    background: #a88bd5;
+    border-radius: 9px;
+    background: #9675c7;
     color: white;
     font-size: 15px;
     cursor: pointer;
+    transition: 0.2s;
 }
 
 button:hover {
-    background: #8969bd;
+    background: #7958ad;
 }
 
-/* RECENT MEMORIES */
-#entryList > div {
+/* MEMORY ENTRIES */
+.entry {
     background: #f8f3ff;
     padding: 18px;
     margin: 15px 0;
     border-radius: 12px;
-    border-left: 4px solid #b49bdc;
+    border-left: 4px solid #a88bd5;
+    overflow-wrap: anywhere;
+}
+
+.entry h4 {
+    color: #8064ad;
 }
 
 /* PRIVACY LOCK */
@@ -100,6 +149,7 @@ button:hover {
     justify-content: center;
     align-items: center;
     padding: 20px;
+    background: linear-gradient(135deg, #f3eaff, #fff4f8);
 }
 
 .lock-card {
@@ -129,14 +179,37 @@ button:hover {
     color: #8e7cc3;
 }
 
-/* MOBILE */
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8976a4;
+}
+
+/* MOBILE RESPONSIVE */
 @media (max-width: 600px) {
-    body {
-        padding: 12px;
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 12px;
     }
 
-    #appContent {
-        padding: 20px;
-        margin: 15px auto;
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    #home {
+        padding: 30px 15px;
+    }
+
+    #home h1 {
+        font-size: 25px;
+    }
+
+    .journal-card {
+        margin: 18px 12px;
+        padding: 22px;
     }
 }
