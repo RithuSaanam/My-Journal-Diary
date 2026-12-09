@@ -1,22 +1,43 @@
 
+
 body {
-    background-color: lightblue;
-    font-family: Arial;
+    background-color: #f0f4ff;
+    font-family: Arial, sans-serif;
     text-align: center;
+    margin: 0;
+    padding: 30px;
 }
 
 h1 {
-    color: darkblue;
+    color: #243b80;
+    font-size: 36px;
+}
+
+h2 {
+    color: #4056a1;
 }
 
 p {
     font-size: 18px;
+    color: #444444;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
 }
 
 button {
-    background-color: blue;
+    background-color: #4056a1;
     color: white;
-    padding: 10px 20px;
+    padding: 12px 25px;
     border: none;
     border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #243b80;
 }
