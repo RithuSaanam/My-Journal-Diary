@@ -1,4 +1,5 @@
 
 function showMessage() {
-    alert("Welcome! Thanks for visiting my website.");
+    document.getElementById("message").innerHTML =
+    "Thank you for visiting my website!";
 }
