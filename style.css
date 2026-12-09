@@ -41,3 +41,36 @@ button {
 button:hover {
     background-color: #243b80;
 }
+
+nav {
+    background-color: #8e7cc3;
+    padding: 15px;
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.journal-card {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #dddddd;
+}
+
+body {
+    background-color: #f7f3fc;
+}
+
+button {
+    background-color: #8e7cc3;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+}
